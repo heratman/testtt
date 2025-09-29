@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Kısa Uygulama</title>
+</head>
+<body>
+  <button onclick="merhaba()">Tıkla</button>
+
+  <script>
+    function merhaba() {
+      alert("Merhaba! Küçük bir uygulamaya hoş geldin!");
+    }
+  </script>
+</body>
+</html>
